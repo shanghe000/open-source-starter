@@ -2,7 +2,7 @@
 
 ![Project cover — xuan jing](docs/images/cover.svg)
 
-一个轻量的开源项目起点：把文档、反馈、检查和发布流程准备好，再专注于项目本身。
+一个轻量的项目模板：把文档、反馈、检查和发布流程准备好，再专注于项目本身。
 
 **状态：可复用的仓库模板。** 不绑定框架或语言；尚未包含业务应用与业务测试。
 
@@ -68,6 +68,6 @@ Actions → **Draft release** → **Run workflow** → 输入 `v0.1.0`。
 
 ## 贡献与许可
 
-[贡献指南](CONTRIBUTING.md) · [行为规范](CODE_OF_CONDUCT.md) · [安全政策](SECURITY.md) · [MIT License](LICENSE)
+[贡献指南](CONTRIBUTING.md) · [行为规范](CODE_OF_CONDUCT.md) · [安全政策](SECURITY.md) · [MITNC-1.0](LICENSE)
 
-保留模板原有许可声明；为新增代码补充适用的版权与许可。
+模板采用源码可用许可 MIT + NO CLAUDE。第 2 条排除了 Anthropic 等指定主体。复用模板时请保留许可声明与该限制，并为新增代码注明适用的版权与许可。
